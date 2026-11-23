@@ -1,5 +1,5 @@
 gutendex 403
-gutenberg 200
+gutenberg 503
 curl: (60) SSL: no alternative certificate subject name matches target hostname 'aleph.gutenberg.org'
 More details here: https://curl.se/docs/sslcerts.html
 
@@ -8,52 +8,512 @@ establish a secure connection to it. To learn more about this situation and
 how to fix it, please visit the webpage mentioned above.
 aleph 000
   loading the Gutenberg catalogue (pg_catalog.csv)…
-  78423 texts in the catalogue
-  skip 5712: not public domain under life+70
-  skip 28000: not public domain under life+70
-  skip 14138: not public domain under life+70
-  skip 15019: not public domain under life+70
-  skip 11283: not public domain under life+70
-  skip 1727: not public domain under life+70
-  skip 16328: not public domain under life+70
-  skip 1497: not public domain under life+70
-  skip 6130: not public domain under life+70
-  skip 2388: not public domain under life+70
-  skip 52927: not public domain under life+70
-  skip 12949: not public domain under life+70
-  skip 13316: not public domain under life+70
-catalogue: 295 books
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/5712: The read operation timed out
+    retry 2 https://gutendex.com/books/5712: The read operation timed out
+    retry 3 https://gutendex.com/books/5712: The read operation timed out
+    retry 4 https://gutendex.com/books/5712: The read operation timed out
+  gutendex unavailable for 5712 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
   loading the Gutenberg catalogue (pg_catalog.csv)…
-  78423 texts in the catalogue
-  skip 1727: not public domain under life+70
-  skip 6130: not public domain under life+70
-  skip 16328: not public domain under life+70
-  skip 1497: not public domain under life+70
-  skip 2388: not public domain under life+70
-  skip 52927: not public domain under life+70
-  skip 12949: not public domain under life+70
-  skip 5712: not public domain under life+70
-  skip 28000: not public domain under life+70
-  skip 14138: not public domain under life+70
-  skip 13316: not public domain under life+70
-catalogue: 295 books
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/28000: The read operation timed out
+    retry 2 https://gutendex.com/books/28000: The read operation timed out
+    retry 3 https://gutendex.com/books/28000: The read operation timed out
+    retry 4 https://gutendex.com/books/28000: The read operation timed out
+  gutendex unavailable for 28000 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
   loading the Gutenberg catalogue (pg_catalog.csv)…
-  78423 texts in the catalogue
-  skip 216: not public domain under life+70
-  skip 2388: not public domain under life+70
-  skip 13316: not public domain under life+70
-  skip 1727: not public domain under life+70
-  skip 16328: not public domain under life+70
-  skip 1497: not public domain under life+70
-  skip 6130: not public domain under life+70
-  skip 52927: not public domain under life+70
-  skip 12949: not public domain under life+70
-  skip 5712: not public domain under life+70
-  skip 28000: not public domain under life+70
-  skip 14138: not public domain under life+70
-catalogue: 295 books
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/14138: The read operation timed out
+    retry 2 https://gutendex.com/books/14138: The read operation timed out
+    retry 3 https://gutendex.com/books/14138: The read operation timed out
+    retry 4 https://gutendex.com/books/14138: The read operation timed out
+  gutendex unavailable for 14138 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
   loading the Gutenberg catalogue (pg_catalog.csv)…
-  78423 texts in the catalogue
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/15019: The read operation timed out
+    retry 2 https://gutendex.com/books/15019: The read operation timed out
+    retry 3 https://gutendex.com/books/15019: The read operation timed out
+    retry 4 https://gutendex.com/books/15019: The read operation timed out
+  gutendex unavailable for 15019 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/11283: The read operation timed out
+    retry 2 https://gutendex.com/books/11283: The read operation timed out
+    retry 3 https://gutendex.com/books/11283: The read operation timed out
+    retry 4 https://gutendex.com/books/11283: The read operation timed out
+  gutendex unavailable for 11283 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1727: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 16328: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1497: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 6130: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 2388: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 52927: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 12949: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 13316: HTTP Error 503: Service Unavailable
+  5712 Sculpture of the Exposition Palaces and Courts
+    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  28000 Inaugural Presidential Address
+    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  14138 Dew Drops, Vol. 37, No. 18, May 3, 1914
+    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  15019 A queens delight
+    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  11283 Plays of Gods and Men
+    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+catalogue: 297 books
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/1727: The read operation timed out
+    retry 2 https://gutendex.com/books/1727: The read operation timed out
+    retry 3 https://gutendex.com/books/1727: The read operation timed out
+    retry 4 https://gutendex.com/books/1727: The read operation timed out
+  gutendex unavailable for 1727 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/6130: The read operation timed out
+    retry 2 https://gutendex.com/books/6130: The read operation timed out
+    retry 3 https://gutendex.com/books/6130: The read operation timed out
+    retry 4 https://gutendex.com/books/6130: The read operation timed out
+  gutendex unavailable for 6130 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 16328: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1497: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 2388: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 52927: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 12949: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 13316: HTTP Error 503: Service Unavailable
+  1727 The Odyssey
+    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  6130 The Iliad
+    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+catalogue: 297 books
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/216: The read operation timed out
+    retry 2 https://gutendex.com/books/216: The read operation timed out
+    retry 3 https://gutendex.com/books/216: The read operation timed out
+    retry 4 https://gutendex.com/books/216: The read operation timed out
+  gutendex unavailable for 216 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/2388: The read operation timed out
+    retry 2 https://gutendex.com/books/2388: The read operation timed out
+    retry 3 https://gutendex.com/books/2388: The read operation timed out
+    retry 4 https://gutendex.com/books/2388: The read operation timed out
+  gutendex unavailable for 2388 (The read operation timed out); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
+    retry 1 https://gutendex.com/books/13316: The read operation timed out
+    retry 2 https://gutendex.com/books/13316: The read operation timed out
+    retry 3 https://gutendex.com/books/13316: The read operation timed out
+    retry 4 https://gutendex.com/books/13316: HTTP Error 503: Service Unavailable
+  gutendex unavailable for 13316 (HTTP Error 503: Service Unavailable); reading the header of the text instead
+    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 16328: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1497: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 52927: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 12949: HTTP Error 503: Service Unavailable
+  216 The Tao Teh King, or the Tao and its Characteristics
+    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  2388 The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)
+    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+  13316 The Theological Tractates and The Consolation of Philosophy
+    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
+    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+catalogue: 298 books
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 16328: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1497: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 52927: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 12949: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Voltaire | Candide: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Molière | L'avare: HTTP Error 503: Service Unavailable
   ws-5cd0056c Dom Juan ou le Festin de pierre
   skip Dom Juan ou le Festin de pierre: too short (3 words)
   ws-80ff6da0 Phèdre (Racine)
@@ -62,93 +522,1259 @@ catalogue: 295 books
   ws-2198bd28 Andromaque (Racine)
     wikisource: 'Andromaque (Racine)' -> 'Andromaque (Racine, éditions Didot, 1854)/À Madame'
   skip Andromaque (Racine): too short (429 words)
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] La Fontaine | Fables: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Beaumarchais | Le mariage de Figaro: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Montesquieu | Lettres persanes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Hugo | Les misérables Tome I: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Hugo | Notre-Dame de Paris: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Hugo | Les contemplations: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Hugo | Hernani: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Hugo | Ruy Blas: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Stendhal | Le rouge et le noir: HTTP Error 503: Service Unavailable
   ws-fe251692 Le Père Goriot
   skip Le Père Goriot: too short (0 words)
-  shelf bac: 35/39
-  unresolved [voix] Cugoano | Thoughts and sentiments on the evil of slavery
-  unresolved [voix] Leo Africanus | The history and description of Africa
-  unresolved [voix] Ibn Batoutah | Voyages
-  unresolved [voix] Mofolo | Chaka
-  unresolved [voix] Hayford | Ethiopia unbound
-  unresolved [voix] Crowther | Journal of an expedition up the Niger
-  unresolved [voix] Johnson | The history of the Yorubas
-  unresolved [voix] Blyden | Christianity, Islam and the Negro race
-  unresolved [voix] Horton | West African countries and peoples
-  skip 45631: not public domain under life+70
-  unresolved [voix] Dunbar | Lyrics of lowly life
-  unresolved [voix] Locke | The new Negro
-  skip 61741: not public domain under life+70
-  unresolved [voix] Hopkins | Contending forces
-  unresolved [voix] Diagne | Les trois volontés de Malic
-  unresolved [voix] Maran | Batouala
-  unresolved [voix] Hazoumé | Doguicimi
-  shelf voix: 14/31
-  skip 408: not public domain under life+70
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Balzac | Eugénie Grandet: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Flaubert | Madame Bovary: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Zola | Germinal: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Zola | L'assommoir: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Zola | Au bonheur des dames: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Maupassant | Boule de suif: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Maupassant | Une vie: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Maupassant | Le Horla: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Baudelaire | Les fleurs du mal: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Rostand | Cyrano de Bergerac: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Apollinaire | Alcools: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Verlaine | Poèmes saturniens: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Rimbaud | Une saison en enfer: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Prévost | Manon Lescaut: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Laclos | Les liaisons dangereuses: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Pascal | Pensées: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Descartes | Discours de la méthode: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Daudet | Lettres de mon moulin: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [bac] Proust | Du côté de chez Swann: HTTP Error 503: Service Unavailable
+  shelf bac: 5/39
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Equiano | The interesting narrative of the life of Olaudah Equiano: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Douglass | Narrative of the life of Frederick Douglass: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Washington | Up from slavery: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Jacobs | Incidents in the life of a slave girl: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Prince | The history of Mary Prince: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Cugoano | Thoughts and sentiments on the evil of slavery: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Plaatje | Native life in South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Leo Africanus | The history and description of Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Ibn Batoutah | Voyages: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Mofolo | Chaka: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Hayford | Ethiopia unbound: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Crowther | Journal of an expedition up the Niger: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Johnson | The history of the Yorubas: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Blyden | Christianity, Islam and the Negro race: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Horton | West African countries and peoples: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Northup | Twelve years a slave: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Truth | Narrative of Sojourner Truth: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Wheatley | Poems on various subjects: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Dunbar | Lyrics of lowly life: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Chesnutt | The conjure woman: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Johnson | The autobiography of an ex-colored man: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Locke | The new Negro: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] McKay | Harlem shadows: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Cullen | Color: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Washington | The story of my life and work: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Wells | Southern horrors: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Cooper | A voice from the South: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Hopkins | Contending forces: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Diagne | Les trois volontés de Malic: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Maran | Batouala: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [voix] Hazoumé | Doguicimi: HTTP Error 503: Service Unavailable
+  shelf voix: 0/31
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Du Bois | The souls of Black folk: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Park | Travels in the interior of Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Binger | Du Niger au golfe de Guinée: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Delafosse | Haut-Sénégal-Niger: HTTP Error 503: Service Unavailable
   ws-f2af66e4 L'Âme nègre
     wikisource: 'L'Âme nègre' -> 'L’Âme nègre'
   skip L'Âme nègre: too short (7 words)
-  unresolved [temoins] Cousturier | Des inconnus chez moi
-  unresolved [temoins] Dubois | Tombouctou la mystérieuse
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Cousturier | Des inconnus chez moi: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Equilbecq | Contes indigènes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Dubois | Tombouctou la mystérieuse: HTTP Error 503: Service Unavailable
   ws-fd0db64e Au soleil (Maupassant)
     wikisource: 'Au soleil (Maupassant)' -> 'Au soleil (recueil)/Au soleil' (edition page)
   skip Au soleil (Maupassant): too short (807 words)
-  unresolved [temoins] Barker | A year's housekeeping in South Africa
-  skip 40830: not public domain under life+70
-  skip 52928: not public domain under life+70
-  unresolved [temoins] Speke | Journal of the discovery of the source of the Nile
-  unresolved [temoins] Bosman | A new and accurate description of the coast of Guinea
-  unresolved [temoins] Delafosse | Les Noirs de l'Afrique
-  unresolved [temoins] Binger | Esclavage, islamisme et christianisme
-  unresolved [temoins] Gide | Voyage au Congo
-  unresolved [temoins] Marchand | Les Dahoméens
-  unresolved [temoins] Trilles | Le totémisme chez les Fân
-  unresolved [temoins] Lebeuf | Zanzibar
-  unresolved [temoins] Vigné d'Octon | Au pays des fétiches
-  unresolved [temoins] Kingsley | Travels in West Africa
-  shelf temoins: 19/37
-  skip 37472: not public domain under life+70
-  skip 75833: not public domain under life+70
-  unresolved [contes] Tremearne | Hausa folk-lore
-  unresolved [contes] Tremearne | Hausa superstitions and customs
-  skip 66923: not public domain under life+70
-  skip 38339: not public domain under life+70
-  unresolved [contes] Callaway | Nursery tales, traditions, and histories of the Zulus
-  unresolved [contes] Rattray | Hausa folk-lore, customs, proverbs
-  skip 72735: not public domain under life+70
-  skip 35410: not public domain under life+70
-  unresolved [contes] Chatelain | Folk-tales of Angola
-  unresolved [contes] Frobenius | The voice of Africa
-  unresolved [contes] Ellis | Yoruba-speaking peoples of the slave coast
-  unresolved [contes] Ellis | The Tshi-speaking peoples of the Gold Coast
-  unresolved [contes] Burlin | Songs and tales from the dark continent
-  unresolved [contes] Monteil | Contes soudanais
-  unresolved [contes] Basset | Contes populaires d'Afrique
-  unresolved [contes] Trilles | Contes et légendes fang
-  unresolved [contes] Allégret | Contes du Gabon
-  unresolved [contes] Dugast | Contes du Sénégal
-  unresolved [contes] Hazoumé | Contes du Dahomey
-  unresolved [contes] Tauxier | Contes bambara
-  shelf contes: 12/35
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Burton | First footsteps in East Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Barth | Travels and discoveries in North and Central Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Gaunt | Alone in West Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Baker | In the heart of Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Barker | A year's housekeeping in South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Anderson | Twenty-five years in a waggon: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Bryce | Impressions of South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Morel | Affairs of West Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Harris | Dawn in darkest Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Foote | Africa and the American flag: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Wilmot | The poetry of South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Stanley | How I found Livingstone: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Livingstone | Missionary travels and researches in South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Speke | Journal of the discovery of the source of the Nile: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Kingsley | Travels in West Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Bosman | A new and accurate description of the coast of Guinea: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Monteil | De Saint-Louis à Tripoli par le lac Tchad: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Delafosse | Les Noirs de l'Afrique: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Binger | Esclavage, islamisme et christianisme: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Gide | Voyage au Congo: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Marchand | Les Dahoméens: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Trilles | Le totémisme chez les Fân: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Lebeuf | Zanzibar: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Vigné d'Octon | Au pays des fétiches: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Psichari | Terres de soleil et de sommeil: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [temoins] Kingsley | Travels in West Africa: HTTP Error 503: Service Unavailable
+  shelf temoins: 2/37
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Bateman | Zanzibar tales: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Bourhill | Fairy tales from South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Dayrell | Folk stories from Southern Nigeria: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Dayrell | Ikom folk stories from Southern Nigeria: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Tremearne | Hausa folk-lore: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Tremearne | Hausa superstitions and customs: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Cronise | Cunnie Rabbit, Mr. Spider and the other beef: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Barker | West African folk-tales: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Honey | South-African folk-tales: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Theal | Kaffir folk-lore: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Callaway | Nursery tales, traditions, and histories of the Zulus: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Bleek | Reynard the fox in South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Rattray | Hausa folk-lore, customs, proverbs: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Bryden | Tales of South Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Stockley | Wild honey: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Harris | Uncle Remus, his songs and his sayings: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Beckwith | Jamaica Anansi stories: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Jekyll | Jamaican song and story: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Chatelain | Folk-tales of Angola: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Frobenius | The voice of Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Ellis | Yoruba-speaking peoples of the slave coast: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Ellis | The Tshi-speaking peoples of the Gold Coast: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Nassau | Fetichism in West Africa: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Nassau | Where animals talk: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Burlin | Songs and tales from the dark continent: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Equilbecq | Essai sur la littérature merveilleuse des noirs: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Monteil | Contes soudanais: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Basset | Contes populaires d'Afrique: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Trilles | Contes et légendes fang: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Allégret | Contes du Gabon: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Dugast | Contes du Sénégal: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Hazoumé | Contes du Dahomey: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [contes] Tauxier | Contes bambara: HTTP Error 503: Service Unavailable
+  shelf contes: 2/35
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] La Fontaine | Fables: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Ségur | Les malheurs de Sophie: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Ségur | Les petites filles modèles: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Ségur | Un bon petit diable: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Ségur | Les vacances: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Ségur | Le général Dourakine: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Malot | En famille: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Daudet | Lettres de mon moulin: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Daudet | Tartarin de Tarascon: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | Le tour du monde en quatre-vingts jours: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | Vingt mille lieues sous les mers: HTTP Error 503: Service Unavailable
   ws-fc09feff Deux ans de vacances
   skip Deux ans de vacances: too short (0 words)
-  unresolved [jeunesse] Perrault | Contes
-  shelf jeunesse: 25/27
-  skip 56075: not public domain under life+70
-  skip 2388: not public domain under life+70
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | Michel Strogoff: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | Voyage au centre de la terre: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | Cinq semaines en ballon: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Carroll | Alice au pays des merveilles: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Grimm | Contes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Andersen | Contes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Defoe | Robinson Crusoé: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Swift | Voyages de Gulliver: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Kipling | Le livre de la jungle: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Bruno | Le tour de la France par deux enfants: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Fénelon | Les aventures de Télémaque: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Perrault | Contes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Verne | L'île mystérieuse: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [jeunesse] Dumas | Les trois mousquetaires: HTTP Error 503: Service Unavailable
+  shelf jeunesse: 1/27
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Marcus Aurelius | Meditations: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Epictetus | The Enchiridion: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Seneca | Seneca's morals of a happy life: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Machiavelli | The prince: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Allen | As a man thinketh: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Emerson | Essays: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Franklin | Autobiography of Benjamin Franklin: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Thoreau | Walden: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Smiles | Self-help: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Conwell | Acres of diamonds: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Arnold | The song celestial: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Montaigne | Essais: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Pascal | Pensées: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] La Rochefoucauld | Réflexions ou sentences et maximes morales: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] Descartes | Discours de la méthode: HTTP Error 503: Service Unavailable
   ws-79507c32 Manuel d'Épictète
   skip Manuel d'Épictète: too short (0 words)
-  shelf dev: 19/21
-  skip 3160: not public domain under life+70
-  shelf classiques-en: 39/40
-  skip 1727: not public domain under life+70
-  skip 16328: not public domain under life+70
-  skip 1497: not public domain under life+70
-  skip 6130: not public domain under life+70
-  skip 2388: not public domain under life+70
-  skip 52927: not public domain under life+70
-  skip 12949: not public domain under life+70
-  skip 5712: not public domain under life+70
-  skip 28000: not public domain under life+70
-  skip 14138: not public domain under life+70
-  skip 13316: not public domain under life+70
-catalogue: 295 books
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [dev] La Bruyère | Les caractères: HTTP Error 503: Service Unavailable
+  shelf dev: 4/21
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Austen | Pride and prejudice: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Austen | Emma: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Brontë | Jane Eyre: An Autobiography: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Brontë | Wuthering heights: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Dickens | Great expectations: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Dickens | A tale of two cities: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Dickens | Oliver Twist: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Dickens | A Christmas carol: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Shelley | Frankenstein: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Stoker | Dracula: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Stevenson | Treasure island: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Stevenson | Strange case of Dr. Jekyll and Mr. Hyde: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Wilde | The picture of Dorian Gray: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Doyle | The adventures of Sherlock Holmes: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Doyle | The hound of the Baskervilles: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Twain | Adventures of Huckleberry Finn: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Twain | The adventures of Tom Sawyer, complete: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Carroll | Alice's adventures in Wonderland: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Melville | Moby Dick: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Hawthorne | The scarlet letter: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Fitzgerald | The great Gatsby: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Conrad | Heart of darkness: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Wells | The war of the worlds: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Wells | The time machine: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Kipling | The jungle book: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Barrie | Peter Pan: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Baum | The wonderful wizard of Oz: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Alcott | Little women: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Burnett | The secret garden: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] London | The call of the wild: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Defoe | Robinson Crusoe: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Swift | Gulliver's travels: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Shakespeare | Hamlet: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Shakespeare | Romeo and Juliet: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Shakespeare | Macbeth: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Homer | The Odyssey: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Dumas | The count of Monte Cristo: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Hugo | Les misérables: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Verne | Twenty thousand leagues under the sea: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  error [classiques-en] Verne | Around the world in eighty days: HTTP Error 503: Service Unavailable
+  shelf classiques-en: 0/40
+catalogue: 298 books

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://itanva.com/</loc><changefreq>weekly</changefreq></url>
-<url><loc>https://itanva.com/livre/1727.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/16328.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/26471.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/1497.html</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://itanva.com/livre/6130.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/26296.html</loc><changefreq>monthly</changefreq></url>
-<url><loc>https://itanva.com/livre/2388.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/52927.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/12949.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/2388.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/1727.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/6130.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/1342.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/84.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/2701.html</loc><changefreq>monthly</changefreq></url>
@@ -296,4 +296,7 @@
 <url><loc>https://itanva.com/livre/38038.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/58900.html</loc><changefreq>monthly</changefreq></url>
 <url><loc>https://itanva.com/livre/ws-7b111b15.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/15019.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/11283.html</loc><changefreq>monthly</changefreq></url>
+<url><loc>https://itanva.com/livre/216.html</loc><changefreq>monthly</changefreq></url>
 </urlset>
