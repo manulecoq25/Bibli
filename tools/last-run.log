@@ -12,107 +12,6 @@ aleph 000
     retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/5712: The read operation timed out
-    retry 2 https://gutendex.com/books/5712: The read operation timed out
-    retry 3 https://gutendex.com/books/5712: The read operation timed out
-    retry 4 https://gutendex.com/books/5712: The read operation timed out
-  gutendex unavailable for 5712 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/28000: The read operation timed out
-    retry 2 https://gutendex.com/books/28000: The read operation timed out
-    retry 3 https://gutendex.com/books/28000: The read operation timed out
-    retry 4 https://gutendex.com/books/28000: The read operation timed out
-  gutendex unavailable for 28000 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/14138: The read operation timed out
-    retry 2 https://gutendex.com/books/14138: The read operation timed out
-    retry 3 https://gutendex.com/books/14138: The read operation timed out
-    retry 4 https://gutendex.com/books/14138: The read operation timed out
-  gutendex unavailable for 14138 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/15019: The read operation timed out
-    retry 2 https://gutendex.com/books/15019: The read operation timed out
-    retry 3 https://gutendex.com/books/15019: The read operation timed out
-    retry 4 https://gutendex.com/books/15019: The read operation timed out
-  gutendex unavailable for 15019 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/11283: The read operation timed out
-    retry 2 https://gutendex.com/books/11283: The read operation timed out
-    retry 3 https://gutendex.com/books/11283: The read operation timed out
-    retry 4 https://gutendex.com/books/11283: The read operation timed out
-  gutendex unavailable for 11283 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 1727: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
   cannot refresh 16328: HTTP Error 503: Service Unavailable
   loading the Gutenberg catalogue (pg_catalog.csv)…
     retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
@@ -125,18 +24,6 @@ aleph 000
     retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 6130: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 2388: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
   cannot refresh 52927: HTTP Error 503: Service Unavailable
   loading the Gutenberg catalogue (pg_catalog.csv)…
     retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
@@ -144,264 +31,7 @@ aleph 000
     retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
   cannot refresh 12949: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 13316: HTTP Error 503: Service Unavailable
-  5712 Sculpture of the Exposition Palaces and Courts
-    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/5712/pg5712.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  28000 Inaugural Presidential Address
-    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/28000/pg28000.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  14138 Dew Drops, Vol. 37, No. 18, May 3, 1914
-    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/14138/pg14138.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  15019 A queens delight
-    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/15019/pg15019.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  11283 Plays of Gods and Men
-    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/11283/pg11283.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-catalogue: 297 books
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/1727: The read operation timed out
-    retry 2 https://gutendex.com/books/1727: The read operation timed out
-    retry 3 https://gutendex.com/books/1727: The read operation timed out
-    retry 4 https://gutendex.com/books/1727: The read operation timed out
-  gutendex unavailable for 1727 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/6130: The read operation timed out
-    retry 2 https://gutendex.com/books/6130: The read operation timed out
-    retry 3 https://gutendex.com/books/6130: The read operation timed out
-    retry 4 https://gutendex.com/books/6130: The read operation timed out
-  gutendex unavailable for 6130 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 16328: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 1497: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 2388: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 52927: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 12949: HTTP Error 503: Service Unavailable
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  cannot refresh 13316: HTTP Error 503: Service Unavailable
-  1727 The Odyssey
-    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/1727/pg1727.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  6130 The Iliad
-    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/6130/pg6130.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-catalogue: 297 books
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/216: The read operation timed out
-    retry 2 https://gutendex.com/books/216: The read operation timed out
-    retry 3 https://gutendex.com/books/216: The read operation timed out
-    retry 4 https://gutendex.com/books/216: The read operation timed out
-  gutendex unavailable for 216 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/2388: The read operation timed out
-    retry 2 https://gutendex.com/books/2388: The read operation timed out
-    retry 3 https://gutendex.com/books/2388: The read operation timed out
-    retry 4 https://gutendex.com/books/2388: The read operation timed out
-  gutendex unavailable for 2388 (The read operation timed out); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  loading the Gutenberg catalogue (pg_catalog.csv)…
-    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
-  catalogue unavailable (HTTP Error 503: Service Unavailable); falling back to Gutendex/header
-    retry 1 https://gutendex.com/books/13316: The read operation timed out
-    retry 2 https://gutendex.com/books/13316: The read operation timed out
-    retry 3 https://gutendex.com/books/13316: The read operation timed out
-    retry 4 https://gutendex.com/books/13316: HTTP Error 503: Service Unavailable
-  gutendex unavailable for 13316 (HTTP Error 503: Service Unavailable); reading the header of the text instead
-    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+catalogue: 298 books
   loading the Gutenberg catalogue (pg_catalog.csv)…
     retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
@@ -426,57 +56,31 @@ catalogue: 297 books
     retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
     retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
   cannot refresh 12949: HTTP Error 503: Service Unavailable
-  216 The Tao Teh King, or the Tao and its Characteristics
-    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/216/pg216.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  2388 The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)
-    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/2388/pg2388.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-  13316 The Theological Tractates and The Consolation of Philosophy
-    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.txt: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 1 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 2 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 3 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 4 https://www.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: HTTP Error 503: Service Unavailable
-    retry 1 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 2 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 3 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
-    retry 4 https://aleph.gutenberg.org/cache/epub/13316/pg13316.cover.medium.jpg: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1011)>
+catalogue: 298 books
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 16328: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 1497: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 52927: HTTP Error 503: Service Unavailable
+  loading the Gutenberg catalogue (pg_catalog.csv)…
+    retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 2 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 3 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+    retry 4 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
+  cannot refresh 12949: HTTP Error 503: Service Unavailable
 catalogue: 298 books
   loading the Gutenberg catalogue (pg_catalog.csv)…
     retry 1 https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv: HTTP Error 503: Service Unavailable
