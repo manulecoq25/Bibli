@@ -1,5 +1,5 @@
 gutendex 403
-gutenberg 504
+gutenberg 200
 curl: (60) SSL: no alternative certificate subject name matches target hostname 'aleph.gutenberg.org'
 More details here: https://curl.se/docs/sslcerts.html
 
